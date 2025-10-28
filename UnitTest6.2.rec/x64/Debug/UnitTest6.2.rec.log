@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest6.2.rec.cpp
+C:\Users\$A7T300-8A5K2R6EDFKT\Desktop\Андрій\Алгоритмізація та програмування\Student\PR6.2.rec\PR6.2.rec\Lab06_2_rec.cpp(50,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+     Creating library C:\Users\$A7T300-8A5K2R6EDFKT\Desktop\Андрій\Алгоритмізація та програмування\Student\PR6.2.rec\x64\Debug\UnitTest6.2.rec.lib and object C:\Users\$A7T300-8A5K2R6EDFKT\Desktop\Андрій\Алгоритмізація та програмування\Student\PR6.2.rec\x64\Debug\UnitTest6.2.rec.exp
+  UnitTest6.2.rec.vcxproj -> C:\Users\$A7T300-8A5K2R6EDFKT\Desktop\Андрій\Алгоритмізація та програмування\Student\PR6.2.rec\x64\Debug\UnitTest6.2.rec.dll
